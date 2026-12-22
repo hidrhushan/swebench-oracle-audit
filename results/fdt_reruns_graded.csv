@@ -1,0 +1,23 @@
+instance_id,agent,ours,orig_ours,fdt_ours,n_fail,example
+astropy__astropy-8872,20251021_SalesforceAIResearch_SAGE_bash_only,,,,,
+astropy__astropy-8872,20251103_SalesforceAIResearch_SAGE_OpenHands,,,,,
+django__django-10097,20250522_tools_claude-4-opus,,0.0,0.0,1.0,['test_URLValidator_raises_error_354 (validators.tests.TestSimpleValidators)']
+django__django-10097,20250522_tools_claude-4-sonnet,,0.0,0.0,1.0,['test_URLValidator_raises_error_354 (validators.tests.TestSimpleValidators)']
+django__django-10097,20250611_moatless_claude-4-sonnet-20250514,,0.0,1.0,0.0,[]
+django__django-10097,20250612_trae,,0.0,0.0,1.0,['test_URLValidator_raises_error_354 (validators.tests.TestSimpleValidators)']
+django__django-10097,20250715_qodo_command,,0.0,1.0,0.0,[]
+django__django-10097,20250720_Lingxi-v1.5_claude-4-sonnet-20250514,,0.0,0.0,1.0,['test_URLValidator_raises_error_354 (validators.tests.TestSimpleValidators)']
+astropy__astropy-8872,20251021_SalesforceAIResearch_SAGE_bash_only,,1.0,1.0,0.0,[]
+astropy__astropy-8872,20251103_SalesforceAIResearch_SAGE_OpenHands,,1.0,1.0,0.0,[]
+django__django-7530,20250611_moatless_claude-4-sonnet-20250514,,1.0,1.0,0.0,[]
+django__django-7530,20250623_warp,,1.0,0.0,1.0,['test_makemigrations_consistency_checks_respect_routers (migrations.test_commands.MakeMigrationsTests)']
+django__django-7530,20250901_warp,,1.0,1.0,0.0,[]
+django__django-7530,20250928_trae_doubao_seed_code,,1.0,0.0,1.0,['test_makemigrations_consistency_checks_respect_routers (migrations.test_commands.MakeMigrationsTests)']
+psf__requests-1724,20250515_Refact_Agent,,0.0,1.0,0.0,[]
+psf__requests-1724,20250519_trae,,0.0,1.0,0.0,[]
+psf__requests-1724,20250603_Refact_Agent_claude-4-sonnet,,0.0,1.0,0.0,[]
+psf__requests-1724,20250611_moatless_claude-4-sonnet-20250514,,0.0,1.0,0.0,[]
+scikit-learn__scikit-learn-12973,20250710_bloop,,1.0,1.0,0.0,[]
+scikit-learn__scikit-learn-12973,20250720_Lingxi-v1.5_claude-4-sonnet-20250514,,1.0,1.0,0.0,[]
+scikit-learn__scikit-learn-12973,20250731_harness_ai,,1.0,1.0,0.0,[]
+scikit-learn__scikit-learn-12973,20250902_atlassian-rovo-dev,,1.0,1.0,0.0,[]

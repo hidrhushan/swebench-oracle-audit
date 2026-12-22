@@ -1,0 +1,11 @@
+instance_id,category,reason,plausible,abs_rejected
+astropy__astropy-7166,beyond_issue,"Issue asks for properties; failing test requires a non-property custom data descriptor to inherit its class docstring, which the reference fix's isdatadescriptor check happens to cover.",28,28
+django__django-13410,contradicts_issue,"Issue proposes catching OSError and returning False; both agents did exactly that. Failing tests require unexpected OSErrors to propagate, as only the reference fix (BlockingIOError) does.",28,28
+django__django-16527,contradicts_issue,"Issue proposes adding has_add_permission next to has_change_permission; agents did so. Failing test requires add+view without change to show the button, which needs the reference fix's replacement.",28,28
+scikit-learn__scikit-learn-12682,reference_api,"Failing tests call dict_learning(method_max_iter=...), a parameter name introduced by the reference fix; the issue only asks SparseCoder to expose max_iter.",28,28
+pydata__xarray-3095,reference_internals,"Failing tests exercise PandasIndexAdapter internals (dtype argument, BasicIndexer unpacking, copy identity) rather than the user-visible copy behaviour in the issue.",28,28
+sphinx-doc__sphinx-8593,reference_internals,"Failing test requires a deprecation warning from importer.get_module_members, a refactor in the reference fix that the issue (':meta public:' on variables) does not mention.",28,28
+sympy__sympy-11618,issue_required,Failing test checks distance between points of different dimension in both orders with symbolic coordinates: the behaviour the issue reports as wrong.,28,28
+matplotlib__matplotlib-25775,reference_internals,"Failing tests pin the Cairo GraphicsContext getter's return value and when the default is read from rcParams, details of the reference implementation beyond the requested Text get/set_antialiased.",21,21
+django__django-11276,beyond_issue,"Issue asks to delegate escape() to html.escape; failing test checks urlize handling of a hex entity, a side effect of the reference fix's use of html.unescape.",26,26
+pytest-dev__pytest-5787,inconclusive_env,"Our re-run could not reinstall the package (no PyPI access in the container), so the failing tests could not be read.",25,25
