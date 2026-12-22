@@ -1,0 +1,10 @@
+{
+  "title": "Who Checks the Checkers? Replication package for a head-to-head study of test-augmentation oracles for SWE-bench Verified",
+  "upload_type": "software",
+  "description": "Code, per-run verdicts and logs for a study that runs three test-augmentation oracles (UTBoost, SWE-ABS and the full developer test files) on the 10,379 SWE-bench Verified patches from 28 agents that pass the official tests, checks each oracle on the developers' own fix, measures agreement, adjudicates high-rejection tasks and recomputes the leaderboard.",
+  "creators": [{"name": "Chaudhari, Bhushan S.", "affiliation": "PCET's Pimpri Chinchwad University, Pune, India", "orcid": "0000-0002-9414-3066"}],
+  "license": "MIT",
+  "keywords": ["SWE-bench", "test oracles", "test augmentation", "patch correctness", "LLM coding agents", "benchmark validity", "empirical software engineering"],
+  "version": "1.0.0",
+  "access_right": "open"
+}
